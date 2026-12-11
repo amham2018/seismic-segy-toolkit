@@ -4,7 +4,7 @@ seismic-segy-toolkit
 A Python toolkit for reading, writing, and quality-controlling SEG-Y seismic data files.
 
 Author: Senior Geophysicist
-License: MIT
+License: Proprietary. See LICENSE.
 """
 
 from .reader import SegyReader

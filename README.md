@@ -133,7 +133,7 @@ segy_toolkit/
 
 ## License
 
-MIT License. See [LICENSE](LICENSE) for details.
+The current version is proprietary. See [LICENSE](LICENSE) for usage terms. Earlier versions retain their original license terms.
 
 ## Author
 
